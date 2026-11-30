@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：90 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：91 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-90_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-91_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -75,6 +75,7 @@
 | **2027-01-01** | Shopify 公开 App 须改用会过期的离线令牌 | [s33](wiki/entries/s33-shopify-expiring-offline-token-readiness.md) |
 | **2027-01-01** | Shopify Tax 免费计算额度改按终身销售额，不再每年重置，过 10 万后对已开通征收的订单收费 | [s52](wiki/entries/s52-shopify-tax-lifetime-discount-readiness.md) |
 | **2027-01-01** | DHL Express 美国账户 Time Definite 平均涨 5.9%；燃油附加改按每周 EIA USGC 即期计价；高风险附加改按票最低额或按公斤取高。不要和 UPS 12-21、FedEx 1-04 的 s75 或 USPS 1-17 的 s68 混用 | [s76](wiki/entries/s76-dhl-express-2027-us-rate-readiness.md) |
+| **2027-01-01 / 2027-02-22** | 加州 1-01、纽约 2-22 起禁止销售将 AI 陪伴聊天功能嵌入或整合进儿童玩具的产品；加州玩具年龄线是 16 岁以下，纽约指向 12 岁及以下，定义不可混用。不要只按纽约新闻稿里的「联网」来圈产品 | [s84](wiki/entries/s84-ny-ca-ai-chatbot-toy-sales-readiness.md) |
 | **2027-01-05** | 美国入境：不满足美国 IOR 资格的外国进口记录人，须自身为 CTPAT 验证成员或指定 CTPAT 已验证报关行申报；按清关日计算，在途货也算。不要和 s35 邮政小包 01-20 的 Entry Type 13 混用，也不要把报关行核验可延到 05-06 当成卖家宽限期 | [s83](wiki/entries/s83-us-ior-ctpat-readiness.md) |
 | **2027-01** | Walmart 单品卖家责任退货率高会被单独下架 | [s44](wiki/entries/s44-walmart-item-return-rate-readiness.md) |
 | **2027-01-11** | Amazon 单 ASIN 捆绑须原厂包装；多数被判定不合规的 listing 从违规通知起有 30 天整改或清库，品牌方举报可能没有宽限期；01-11 当天没通知不等于合规 | [s34](wiki/entries/s34-amazon-bundle-manufacturer-packaging-readiness.md) |
@@ -99,7 +100,7 @@
 
 ## 全部条目
 
-共 90 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 91 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -207,6 +208,7 @@
 - [UPS / FedEx 2027 运费就绪体检（12-21 UPS 平均涨 5.9% × 01-04 FedEx 平均涨 5.9% × 附加处理最低计费重 40→50 磅）](wiki/entries/s75-ups-fedex-2027-rate-readiness.md)
 - [DHL Express 2027 美国运费就绪体检（01-01 美国账户平均涨 5.9% × 燃油附加改按周 USGC 即期 × 高风险附加改按票或按公斤取高）](wiki/entries/s76-dhl-express-2027-us-rate-readiness.md)
 - [美国进口记录人（IOR）与 CTPAT 报关就绪体检（01-05 起 × 外国 IOR 须 CTPAT 或指定已验证报关行 × 在途货清关也算 × 勿与 s35 混用）](wiki/entries/s83-us-ior-ctpat-readiness.md)
+- [加州与纽约 AI 对话玩具禁售就绪体检（加州 01-01、纽约 02-22 起 × 年龄与定义不同勿混用 × 平台可能按辖区限制）](wiki/entries/s84-ny-ca-ai-chatbot-toy-sales-readiness.md)
 
 #### 订阅收款（Stripe / App Store / Google Play）
 
@@ -239,7 +241,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 90 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 91 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 

@@ -94,3 +94,4 @@
 | Amazon AWD / MCF / MCD 2027 费用与燃油附加就绪体检（02-01 燃油附加扩到 AWD 运输和 MCD × 处理/运输新费率 × 03-01 库龄仓储 × MCF 1-15 平均涨 3.5%） | SaaS | 运营 | | [s81-amazon-awd-mcd-2027-fee-readiness](entries/s81-amazon-awd-mcd-2027-fee-readiness.md) |
 | TikTok Shop 美国站 Virtual Bundles 开放就绪体检（11-26 页更新：全体卖家可用 × Product Bundle 转换会删 SKU 并作废促销 × 跨仓/拆包裹仍要白名单） | SaaS | 运营 | | [s82-tiktok-shop-us-virtual-bundles-readiness](entries/s82-tiktok-shop-us-virtual-bundles-readiness.md) |
 | 美国进口记录人（IOR）与 CTPAT 报关就绪体检（01-05 起 × 外国 IOR 须 CTPAT 或指定已验证报关行 × 在途货清关也算 × 勿与 s35 混用） | SaaS | 运营 | | [s83-us-ior-ctpat-readiness](entries/s83-us-ior-ctpat-readiness.md) |
+| 加州与纽约 AI 对话玩具禁售就绪体检（加州 01-01、纽约 02-22 起 × 年龄与定义不同勿混用 × 平台可能按辖区限制） | SaaS | 运营 | | [s84-ny-ca-ai-chatbot-toy-sales-readiness](entries/s84-ny-ca-ai-chatbot-toy-sales-readiness.md) |
