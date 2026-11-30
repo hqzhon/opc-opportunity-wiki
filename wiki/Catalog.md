@@ -44,7 +44,7 @@
 | Apple 订阅多席位就绪体检（10-22 默认开启 × 关错开关会停续费 × 冬季群组购买） | SaaS | 技术 | 是 | [s31-apple-multiseat-subscription-readiness](entries/s31-apple-multiseat-subscription-readiness.md) |
 | Google Play 拒付成本就绪体检（8-03 后订单由开发者承担 × 24 小时 ReviewRefund × 只认第一次回应） | SaaS | 技术 | 是 | [s32-google-play-chargeback-review-readiness](entries/s32-google-play-chargeback-review-readiness.md) |
 | Shopify 公开 App 过期离线令牌迁移体检（01-01 下架 × 01-15 商家警告 × 04-01 返回 403） | SaaS | 技术 | 是 | [s33-shopify-expiring-offline-token-readiness](entries/s33-shopify-expiring-offline-token-readiness.md) |
-| Amazon 捆绑商品原厂包装新规体检（01-11 起 × 授权信 × 不合规下架记违规） | SaaS | 运营 | 是 | [s34-amazon-bundle-manufacturer-packaging-readiness](entries/s34-amazon-bundle-manufacturer-packaging-readiness.md) |
+| Amazon 捆绑商品原厂包装新规体检（01-11 起 × 授权信 × 多数违规通知后有 30 天宽限期） | SaaS | 运营 | 是 | [s34-amazon-bundle-manufacturer-packaging-readiness](entries/s34-amazon-bundle-manufacturer-packaging-readiness.md) |
 | 美国邮政小包 Entry Type 13 就绪体检（01-20 起 × 301 关税与 FDA/CPSC 类商品 × 缺数据被扣或退回） | SaaS | 运营 | 是 | [s35-us-postal-entry-type13-readiness](entries/s35-us-postal-entry-type13-readiness.md) |
 | Amazon 安全类目百万责任险就绪体检（11-02 起 × 不论销量 × 中国卖家须走 AIA） | SaaS | 运营 | 是 | [s36-amazon-liability-insurance-readiness](entries/s36-amazon-liability-insurance-readiness.md) |
 | Shopify 公开 App IP 白名单就绪体检（11-12 批量失败 × 11-20 下架 × ASN/静态 IP） | SaaS | 技术 | 是 | [s37-shopify-ip-allowlist-readiness](entries/s37-shopify-ip-allowlist-readiness.md) |
@@ -93,3 +93,4 @@
 | Google Merchant Center 促销价 30 天窗就绪体检（sale_price 持续期不宜超过 30 天 × 过长可能失去划线价与促销标 × 与 s43 图规、促销标题分开） | SaaS | 皆可 | | [s80-google-merchant-sale-price-30-day-readiness](entries/s80-google-merchant-sale-price-30-day-readiness.md) |
 | Amazon AWD / MCF / MCD 2027 费用与燃油附加就绪体检（02-01 燃油附加扩到 AWD 运输和 MCD × 处理/运输新费率 × 03-01 库龄仓储 × MCF 1-15 平均涨 3.5%） | SaaS | 运营 | | [s81-amazon-awd-mcd-2027-fee-readiness](entries/s81-amazon-awd-mcd-2027-fee-readiness.md) |
 | TikTok Shop 美国站 Virtual Bundles 开放就绪体检（11-26 页更新：全体卖家可用 × Product Bundle 转换会删 SKU 并作废促销 × 跨仓/拆包裹仍要白名单） | SaaS | 运营 | | [s82-tiktok-shop-us-virtual-bundles-readiness](entries/s82-tiktok-shop-us-virtual-bundles-readiness.md) |
+| 美国进口记录人（IOR）与 CTPAT 报关就绪体检（01-05 起 × 外国 IOR 须 CTPAT 或指定已验证报关行 × 在途货清关也算 × 勿与 s35 混用） | SaaS | 运营 | | [s83-us-ior-ctpat-readiness](entries/s83-us-ior-ctpat-readiness.md) |
