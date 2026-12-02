@@ -64,10 +64,10 @@
 | **11-20 / 2027-01-01** | Shopify 自定义 App 装到客户店须配 IP 白名单，漏一个影响全部外部安装 | [s47](wiki/entries/s47-shopify-custom-app-ip-allowlist-readiness.md) |
 | **12-01** | Google Play 卖进或卖出日本须完成收款授权，否则全球打款可能被冻结 | [s60](wiki/entries/s60-google-play-japan-payout-authorization-readiness.md) |
 | **12-01** | Shopify 退货 / 订阅 App 的买家自助登录须改用 Customer Account API，否则可能失去 Built for Shopify | [s65](wiki/entries/s65-shopify-bfs-customer-account-api-readiness.md) |
-| **12-01 / 2027-01-01** | Shopify 在店面运行的 App 须声明 allowed_sources：12-01 起拒发版与提交，01-01 起公开 App 下架、自定义 App 外部安装连坐 | [s66](wiki/entries/s66-shopify-network-access-declaration-readiness.md) |
 | **12-01 / 2027-01-01** | Shopify 弃单恢复 URL 须获准全部四个受保护顾客字段：公开 App 12-01 前要过审核（可能要几周），自定义 App 到 2027-01-01；未获准则 GraphQL 整查询失败，REST 静默丢链接 | [s70](wiki/entries/s70-shopify-abandoned-checkout-url-pcd-readiness.md) |
 | **12-02 / 2027-03-31** | Lemon Squeezy 关停：12-02 迁移工具上线，3-31 停止处理交易（含续费），官方不延期 | [s64](wiki/entries/s64-lemon-squeezy-migration-readiness.md) |
 | **12-07** | TikTok Shop 越南站与马来西亚站：买家责任退货（改变主意、尺寸太大或太小、下错尺码）的运费承担从 12-07 起调整。越南站商城卖家退回运费平台补贴 50%、其他卖家承担 100%；马来西亚站相关卖家承担去程和退回运费。两站规则不同，不要混用，也不要套到美/英/欧区 | [s85](wiki/entries/s85-tiktok-shop-vn-my-buyer-fault-return-shipping-readiness.md) |
+| **12-08 / 2027-01-01** | Shopify 在店面运行的 App 须声明 allowed_sources：12-08 起拒发版与提交（官方已从 12-01 延期），01-01 起公开 App 下架、自定义 App 外部安装连坐 | [s66](wiki/entries/s66-shopify-network-access-declaration-readiness.md) |
 | **12-08** | TikTok Shop BFCM 保护期结束，低分店触发禁上新 | [s28](wiki/entries/s28-tiktok-shop-ahr-bfcm-readiness.md) |
 | **12-10** | Amazon 英德法意西站：APRL 退货在途遗失或交付拒收将自动退买家；亚马逊承运可走 SAFE-T，其他快递不能向平台索赔；官方建议先签收。不要和美国站 12-18 的 s27 混用 | [s77](wiki/entries/s77-amazon-eu-uk-aprl-auto-refund-readiness.md) |
 | **12-18** | Amazon FBM 退货须预付面单，7 天不处理自动退款 | [s27](wiki/entries/s27-amazon-fbm-prepaid-return-label-readiness.md) |
@@ -151,7 +151,7 @@
 - [Shopify Tax 免费额度改按终身销售额就绪体检（2027-01-01 起不再每年重置 × 10 万门槛 × 超线按单计费）](wiki/entries/s52-shopify-tax-lifetime-discount-readiness.md)
 - [Shopify Shop 刊登资格更新体检（11-10 起非 Shopify Payments 店也可出现在 Shop × 全店资格已更新 × 未达标会被拿下）](wiki/entries/s54-shopify-shop-eligibility-readiness.md)
 - [Shopify 退货与订阅 App 买家登录就绪体检（12-01 起须用 Customer Account API × 否则可能失去 Built for Shopify）](wiki/entries/s65-shopify-bfs-customer-account-api-readiness.md)
-- [Shopify 店面前端网络访问声明就绪体检（12-01 拒发版与提交 × 2027-01-01 下架 × 须声明 allowed_sources）](wiki/entries/s66-shopify-network-access-declaration-readiness.md)
+- [Shopify 店面前端网络访问声明就绪体检（12-08 拒发版与提交 × 2027-01-01 下架 × 须声明 allowed_sources）](wiki/entries/s66-shopify-network-access-declaration-readiness.md)
 - [Shopify 店面 Script Tag 停用迁移体检（10-01 已禁新建 × 2027-03-01 停止注入 × 须改为 App embed 或像素）](wiki/entries/s67-shopify-script-tag-deprecation-readiness.md)
 - [Shopify 弃单恢复链接受保护顾客数据就绪体检（12-01 公开 App 须获准四字段 × 2027-01-01 自定义 App 须自助开通 × 未获准则 GraphQL 整查询失败）](wiki/entries/s70-shopify-abandoned-checkout-url-pcd-readiness.md)
 
