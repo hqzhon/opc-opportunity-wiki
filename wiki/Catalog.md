@@ -96,3 +96,4 @@
 | 美国进口记录人（IOR）与 CTPAT 报关就绪体检（01-05 起 × 外国 IOR 须 CTPAT 或指定已验证报关行 × 在途货清关也算 × 勿与 s35 混用） | SaaS | 运营 | | [s83-us-ior-ctpat-readiness](entries/s83-us-ior-ctpat-readiness.md) |
 | 加州与纽约 AI 对话玩具禁售就绪体检（加州 01-01、纽约 02-22 起 × 年龄与定义不同勿混用 × 平台可能按辖区限制） | SaaS | 运营 | | [s84-ny-ca-ai-chatbot-toy-sales-readiness](entries/s84-ny-ca-ai-chatbot-toy-sales-readiness.md) |
 | TikTok Shop 越南与马来西亚站买家责任退货运费就绪体检（12-07 起 × 越南商城退回运费 50/50、其他卖家 100% × 马来西亚相关卖家承担往返运费 × 勿混用） | SaaS | 运营 | | [s85-tiktok-shop-vn-my-buyer-fault-return-shipping-readiness](entries/s85-tiktok-shop-vn-my-buyer-fault-return-shipping-readiness.md) |
+| TikTok Shop 美国站直播拍卖发品预审就绪体检（12-03 起发布前审核主图与标题 × 锤子图/Logo/占位图不可发 × 勿套用到其他站点） | SaaS | 运营 | | [s86-tiktok-shop-us-live-auction-listing-review-readiness](entries/s86-tiktok-shop-us-live-auction-listing-review-readiness.md) |
