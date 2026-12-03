@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：93 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：94 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-93_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-94_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -64,6 +64,7 @@
 | **11-20 / 2027-01-01** | Shopify 自定义 App 装到客户店须配 IP 白名单，漏一个影响全部外部安装 | [s47](wiki/entries/s47-shopify-custom-app-ip-allowlist-readiness.md) |
 | **12-02 / 2027-03-31** | Lemon Squeezy 关停：12-02 迁移工具已上线，3-31 停止处理交易（含续费）且不延期；用量计费与 PayPal 订阅不能按原方式迁移 | [s64](wiki/entries/s64-lemon-squeezy-migration-readiness.md) |
 | **12-03** | TikTok Shop 美国站直播拍卖：12-03 起商品信息在发布前审核，主图须清晰展示实际在售商品，锤子图（含变体）、Logo 图、占位图或与商品不符的图不可用；标题须能明确识别商品且须与主图指向同一件实物，否则无法发布。不要套用到英区、欧盟站或其他站点，也不要当成全店普通 Listing 规则 | [s86](wiki/entries/s86-tiktok-shop-us-live-auction-listing-review-readiness.md) |
+| **12-04 / 12-31** | TikTok Shop 美国站店铺表现分（SPS）：发货时效、运输时效、卖家责任取消率、售后处理时长四项指标，12-04 至 12-31 每日最多降 0.3 分，1-01 起恢复正常计算；11-13 至 12-03 的「不降分」到 12-03 结束。不要把它当成 s28 的账户健康分保护期（12-08 处罚回归） | [s87](wiki/entries/s87-tiktok-shop-us-sps-holiday-buffer-readiness.md) |
 | **12-07** | TikTok Shop 越南站与马来西亚站：买家责任退货（改变主意、尺寸太大或太小、下错尺码）的运费承担从 12-07 起调整。越南站商城卖家退回运费平台补贴 50%、其他卖家承担 100%；马来西亚站相关卖家承担去程和退回运费。两站规则不同，不要混用，也不要套到美/英/欧区 | [s85](wiki/entries/s85-tiktok-shop-vn-my-buyer-fault-return-shipping-readiness.md) |
 | **12-08 / 2027-01-01** | Shopify 在店面运行的 App 须声明 allowed_sources：12-08 起拒发版与提交（官方已从 12-01 延期），01-01 起公开 App 下架、自定义 App 外部安装连坐 | [s66](wiki/entries/s66-shopify-network-access-declaration-readiness.md) |
 | **12-08** | TikTok Shop BFCM 保护期结束，低分店触发禁上新 | [s28](wiki/entries/s28-tiktok-shop-ahr-bfcm-readiness.md) |
@@ -100,7 +101,7 @@
 
 ## 全部条目
 
-共 93 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 94 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -189,6 +190,7 @@
 - [TikTok Shop 美国站 Virtual Bundles 开放就绪体检（11-26 页更新：全体卖家可用 × Product Bundle 转换会删 SKU 并作废促销 × 跨仓/拆包裹仍要白名单）](wiki/entries/s82-tiktok-shop-us-virtual-bundles-readiness.md)
 - [TikTok Shop 越南与马来西亚站买家责任退货运费就绪体检（12-07 起 × 越南商城退回运费 50/50、其他卖家 100% × 马来西亚相关卖家承担往返运费 × 勿混用）](wiki/entries/s85-tiktok-shop-vn-my-buyer-fault-return-shipping-readiness.md)
 - [TikTok Shop 美国站直播拍卖发品预审就绪体检（12-03 起发布前审核主图与标题 × 锤子图/Logo/占位图不可发 × 勿套用到其他站点）](wiki/entries/s86-tiktok-shop-us-live-auction-listing-review-readiness.md)
+- [TikTok Shop 美国站 SPS 假日缓冲期就绪体检（12-04 至 12-31 四项指标每日最多降 0.3 分 × 1-01 恢复正常计算 × 勿与 s28 的 AHR 保护期混用）](wiki/entries/s87-tiktok-shop-us-sps-holiday-buffer-readiness.md)
 
 #### Etsy / Walmart / Google Merchant
 
@@ -243,7 +245,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 93 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 94 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 

@@ -46,6 +46,8 @@ US TikTok Shop 中小品牌与跨境卖家（含中国卖家美区店）：AHR �
 
 不能承诺申诉成功或分数回升，决定权在平台。1–50 分档新处罚、扣分细则各市场不同、公开页滞后，必须以客户 Seller Center 的里程碑表与通知为准。代申诉需要后台权限，用子账号与最小权限，别拿主账号密码。别为刷「完成订单」加分造单——平台会查虚假订单，后果比扣分严重。BFCM 的 SLA 宽限（US 本地发货 11-11 至 11-24、12-02 至 12-05 加 1 个工作日，11-25 至 12-01 加 2 个工作日，预售/缺货补发不适用）只是缓冲，不能当常态。
 
+不要把本条的账户健康分（AHR）保护期（11-04 至 12-07，12-08 起处罚回归）写成店铺表现分（SPS）的假日保护。美国站 SPS 里发货时效、运输时效、卖家责任取消率、售后处理时长四项指标的「不降分」期到 12-03，「缓冲期」是 12-04 至 12-31，见 [s87](s87-tiktok-shop-us-sps-holiday-buffer-readiness.md)。
+
 ## 来源线索
 
 - [TokVendors: TikTok Shop AHR Update — What Changes on November 4, 2026（通知转述与清单）](https://tokvendors.com/blog/tiktok-shop-ahr-update/)
@@ -53,3 +55,4 @@ US TikTok Shop 中小品牌与跨境卖家（含中国卖家美区店）：AHR �
 - [TikTok Shop Seller University (US): Seller Enforcement Policy](https://seller-us.tiktok.com/university/essay?from=policy&identity=1&knowledge_id=2380042836166443&role=1)
 - [TikTok Shop Seller University (US): Campaign FAQs（BFCM 报名的 AHR / SPS / 迟发率门槛）](https://seller-us.tiktok.com/university/essay?knowledge_id=7823403742840619&lang=en)
 - [TikTok Shop Seller University (US): Policy Pulse (September 2026)（08-17 的同类调整）](https://seller-us.tiktok.com/university/essay?knowledge_id=6747273381791534&lang=en)
+- 相关但独立：[s87 TikTok Shop 美国站 SPS 假日缓冲期就绪体检](s87-tiktok-shop-us-sps-holiday-buffer-readiness.md)
