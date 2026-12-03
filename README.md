@@ -62,7 +62,7 @@
 | **11-11 起 / 11-19 起 / 2027-01-31** | TikTok Shop 欧盟八站：德/西/法/爱/意 11-11 至 12-31、比/荷/波 11-19 至 12-31 的合格订单可退到 1-31；二手、珠宝、电子和拍卖仍为 14 天；不要套用英区 11-06 或美区 2-10 | [s79](wiki/entries/s79-tiktok-shop-eu-holiday-returns-readiness.md) |
 | **11-16 起** | Amazon 充电锂电智能硬件须经授权 TIC 送检，通知已发完，不合规 Listing 可能被下架 | [s51](wiki/entries/s51-amazon-lithium-battery-tic-readiness.md) |
 | **11-20 / 2027-01-01** | Shopify 自定义 App 装到客户店须配 IP 白名单，漏一个影响全部外部安装 | [s47](wiki/entries/s47-shopify-custom-app-ip-allowlist-readiness.md) |
-| **12-02 / 2027-03-31** | Lemon Squeezy 关停：12-02 迁移工具上线，3-31 停止处理交易（含续费），官方不延期 | [s64](wiki/entries/s64-lemon-squeezy-migration-readiness.md) |
+| **12-02 / 2027-03-31** | Lemon Squeezy 关停：12-02 迁移工具已上线，3-31 停止处理交易（含续费）且不延期；用量计费与 PayPal 订阅不能按原方式迁移 | [s64](wiki/entries/s64-lemon-squeezy-migration-readiness.md) |
 | **12-03** | TikTok Shop 美国站直播拍卖：12-03 起商品信息在发布前审核，主图须清晰展示实际在售商品，锤子图（含变体）、Logo 图、占位图或与商品不符的图不可用；标题须能明确识别商品且须与主图指向同一件实物，否则无法发布。不要套用到英区、欧盟站或其他站点，也不要当成全店普通 Listing 规则 | [s86](wiki/entries/s86-tiktok-shop-us-live-auction-listing-review-readiness.md) |
 | **12-07** | TikTok Shop 越南站与马来西亚站：买家责任退货（改变主意、尺寸太大或太小、下错尺码）的运费承担从 12-07 起调整。越南站商城卖家退回运费平台补贴 50%、其他卖家承担 100%；马来西亚站相关卖家承担去程和退回运费。两站规则不同，不要混用，也不要套到美/英/欧区 | [s85](wiki/entries/s85-tiktok-shop-vn-my-buyer-fault-return-shipping-readiness.md) |
 | **12-08 / 2027-01-01** | Shopify 在店面运行的 App 须声明 allowed_sources：12-08 起拒发版与提交（官方已从 12-01 延期），01-01 起公开 App 下架、自定义 App 外部安装连坐 | [s66](wiki/entries/s66-shopify-network-access-declaration-readiness.md) |
@@ -225,7 +225,7 @@
 - [Google Play 交易者身份声明就绪体检（2027-02-01 前须在 Console 声明 × 未完成可能被拦截更新或全球下架 × 3-01 起向用户展示）](wiki/entries/s61-google-play-trader-status-declaration-readiness.md)
 - [Apple 年龄分级新内容描述就绪体检（2027-01-12 前须完成 Shared Location 与 Dating and Relationships 声明 × 约会类至少 18+）](wiki/entries/s62-apple-age-rating-descriptors-readiness.md)
 - [Apple 中国大陆 AIGC 与安全评估合规就绪体检（2027-01-31 前现有应用须完成并核验声明否则中国区不可售 × 无相关功能也须选 No）](wiki/entries/s63-apple-china-aigc-security-assessment-readiness.md)
-- [Lemon Squeezy 关停迁移就绪体检（12-02 工具上线 × 2027-03-31 停止处理交易含续费 × 官方不延期）](wiki/entries/s64-lemon-squeezy-migration-readiness.md)
+- [Lemon Squeezy 关停迁移就绪体检（12-02 迁移工具已上线 × 2027-03-31 停止处理交易含续费且不延期 × 用量计费订阅不能迁）](wiki/entries/s64-lemon-squeezy-migration-readiness.md)
 
 ### 其他导航
 
