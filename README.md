@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：94 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：95 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-94_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-95_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -82,6 +82,7 @@
 | **2027-01-11** | Amazon 单 ASIN 捆绑须原厂包装；多数被判定不合规的 listing 从违规通知起有 30 天整改或清库，品牌方举报可能没有宽限期；01-11 当天没通知不等于合规 | [s34](wiki/entries/s34-amazon-bundle-manufacturer-packaging-readiness.md) |
 | **2027-01-12** | Apple 年龄分级问卷须完成 Shared Location 与 Dating and Relationships 声明，约会类最低 18+ | [s62](wiki/entries/s62-apple-age-rating-descriptors-readiness.md) |
 | **2027-01-15 / 02-01** | Amazon FBA 配送费上调、仓储费改按库龄计 | [s45](wiki/entries/s45-amazon-fba-2027-fee-readiness.md) |
+| **2027-01-15 / 04-01** | Amazon 欧洲站与英国站：01-15 起低价 FBA 扩到此前排除的七个类目，家纺地毯 ≤£20/€20 销售佣金 15%→8%；英国信封/小包裹/标准包裹配送费平均降 £0.12/£0.21/£0.22，其他欧洲站（瑞典除外）低价 FBA/信封/小包裹平均涨 €0.10/€0.11/€0.05；04-01 起仓储费改为按库龄的统一月费。不要和美国站 s45 混用（美国燃油附加是 3.5%，仓储改期是 2-01） | [s88](wiki/entries/s88-amazon-eu-uk-2027-fee-readiness.md) |
 | **2027-01-17** | 美国邮政商业件平均涨 5.9%，并加收 11% 燃油附加；USPS Ship / APV 短付按欠付额加收 20% 再计价费 | [s68](wiki/entries/s68-usps-2027-price-repricing-readiness.md) |
 | **2027-01-18 / 01-31** | Amazon Ads 旧 Sponsored Ads / DVA+ 报表页：1-18 起不能新建或编辑、改为只读并继续投递，1-31 关闭并永久删除未迁移的保存报表、定期报表和历史数据。不要用仍写着 12-31 的 What's New | [s78](wiki/entries/s78-amazon-ads-unified-reporting-migration-readiness.md) |
 | **2027-01-20** | 美国邮政小包 Entry Type 13 电子申报 | [s35](wiki/entries/s35-us-postal-entry-type13-readiness.md) |
@@ -101,7 +102,7 @@
 
 ## 全部条目
 
-共 94 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 95 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -175,6 +176,7 @@
 - [Amazon 英德法意西站 FBM 预付面单退货自动退款就绪体检（12-10 起 × 遗失或拒收自动退买家 × 非亚马逊承运商不获平台赔付）](wiki/entries/s77-amazon-eu-uk-aprl-auto-refund-readiness.md)
 - [Amazon Ads 旧报表迁到统一报表就绪体检（01-18 起只读 × 01-31 关闭并删除未迁移数据 × 不要用 What's New 的 12-31）](wiki/entries/s78-amazon-ads-unified-reporting-migration-readiness.md)
 - [Amazon AWD / MCF / MCD 2027 费用与燃油附加就绪体检（02-01 燃油附加扩到 AWD 运输和 MCD × 处理/运输新费率 × 03-01 库龄仓储 × MCF 1-15 平均涨 3.5%）](wiki/entries/s81-amazon-awd-mcd-2027-fee-readiness.md)
+- [Amazon 欧洲站与英国站 2027 费用调整利润体检（01-15 英站降、其他欧洲站部分涨 × 低价 FBA 扩类目 × 04-01 库龄仓储）](wiki/entries/s88-amazon-eu-uk-2027-fee-readiness.md)
 
 #### TikTok Shop 卖家
 
@@ -245,7 +247,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 94 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 95 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 
