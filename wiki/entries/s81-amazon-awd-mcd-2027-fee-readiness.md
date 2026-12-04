@@ -26,7 +26,7 @@
 
 不要把 3.5% 加在销售额、库存货值或整笔 AWD 账单上——官方写的是扩到 **AWD 运输费** 和 **MCD 费用**，仓储费和处理费是另一些行。一件货如果先从 AWD 补到 FBA、再由 FBA 送给买家，可能在 AWD 运输费和 FBA 配送费上各付一次 3.5% 附加；不要漏算，也不要把已经含附加的报价再乘一次。
 
-与 [s45](s45-amazon-fba-2027-fee-readiness.md) 的分工：s45 管 FBA 配送费、FBA 库龄仓储和低库存水平费；本条管 AWD / MCF / MCD，以及燃油附加的扩围。可打包销售，条目和报价分开。
+与 [s45](s45-amazon-fba-2027-fee-readiness.md) 的分工：s45 管 FBA 配送费、FBA 库龄仓储和低库存水平费；本条管 AWD / MCF / MCD，以及燃油附加的扩围。可打包销售，条目和报价分开。美国 AWD 的双池容量分配、2027-01-07 起超限无法创建新货件，以及仓储预留在 2027-02-01 起改按申请量计费，见 [s89](s89-amazon-awd-capacity-allocation-readiness.md)；不要把「超限不能发货」写成费率问题，也不要把预留计费口径套进 02-01 的处理费 / 运输费表。
 
 ## 目标客户
 
@@ -46,7 +46,7 @@
 
 ## 注意的坑
 
-不要说「FBA 燃油附加也要再涨 3.5%」——官方写的是 FBA 附加费率维持 3.5% 不变，这次是把同一附加扩到 AWD 运输和 MCD。不要把 3.5% 加在售价或全部 AWD 费用上。处理费 $1.55、运输 $1.58、40% 折扣、LTL +8%、SPD +1.5% 以 Seller Central 最终政策页和客户账单为准，交付前登录核对。容量预留、移除和废弃的费率官方只说「相应收费」，不要编造数字。AWD 仓储 2.5 倍是存放超过 12 个月，不要套用 s45 里 FBA「周转超过 6 个月更贵」的口径。上面价格只是示意，需自行验证。
+不要说「FBA 燃油附加也要再涨 3.5%」——官方写的是 FBA 附加费率维持 3.5% 不变，这次是把同一附加扩到 AWD 运输和 MCD。不要把 3.5% 加在售价或全部 AWD 费用上。处理费 $1.55、运输 $1.58、40% 折扣、LTL +8%、SPD +1.5% 以 Seller Central 最终政策页和客户账单为准，交付前登录核对。容量预留、移除和废弃的费率官方只说「相应收费」，不要编造数字。预留从 02-01 起是否改按申请量计费、以及 01-07 容量上限检查，以 s89 和客户后台为准，不要在本条补编。AWD 仓储 2.5 倍是存放超过 12 个月，不要套用 s45 里 FBA「周转超过 6 个月更贵」的口径。上面价格只是示意，需自行验证。
 
 ## 来源线索
 
@@ -57,4 +57,4 @@
 - [Supply Chain Dive: Amazon to expand fuel and logistics surcharge to more services（2026-11-17）](https://www.supplychaindive.com/news/amazon-to-expand-fuel-and-logistics-surcharge-to-more-services/874693/)
 - [The Conveyor: Amazon adds 3.5% fuel surcharge to AWD fees from Feb 1（2026-11-18）](https://www.theconveyor.co/p/amazon-fuel-surcharge-awd-feb-1)
 - [EcomCrew: Amazon's Fuel Surcharge Is Spreading to AWD in February（2026-11-22；提醒附加只加在运输费上）](https://www.ecomcrew.com/amazons-fuel-surcharge-is-spreading-to-awd-in-february/)
-- 相关但独立：[s45 Amazon 2027 FBA 费用调整利润体检](s45-amazon-fba-2027-fee-readiness.md)
+- 相关但独立：[s45 Amazon 2027 FBA 费用调整利润体检](s45-amazon-fba-2027-fee-readiness.md)、[s89 Amazon 美国站 AWD 容量分配与上限检查就绪体检](s89-amazon-awd-capacity-allocation-readiness.md)

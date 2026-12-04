@@ -99,3 +99,4 @@
 | TikTok Shop 美国站直播拍卖发品预审就绪体检（12-03 起发布前审核主图与标题 × 锤子图/Logo/占位图不可发 × 勿套用到其他站点） | SaaS | 运营 | | [s86-tiktok-shop-us-live-auction-listing-review-readiness](entries/s86-tiktok-shop-us-live-auction-listing-review-readiness.md) |
 | TikTok Shop 美国站 SPS 假日缓冲期就绪体检（12-04 至 12-31 四项指标每日最多降 0.3 分 × 1-01 恢复正常计算 × 勿与 s28 的 AHR 保护期混用） | SaaS | 运营 | | [s87-tiktok-shop-us-sps-holiday-buffer-readiness](entries/s87-tiktok-shop-us-sps-holiday-buffer-readiness.md) |
 | Amazon 欧洲站与英国站 2027 费用调整利润体检（01-15 英站降、其他欧洲站部分涨 × 低价 FBA 扩类目 × 04-01 库龄仓储） | SaaS | 运营 | | [s88-amazon-eu-uk-2027-fee-readiness](entries/s88-amazon-eu-uk-2027-fee-readiness.md) |
+| Amazon 美国站 AWD 容量分配与上限检查就绪体检（12-04 一次性调额申请截止 × 01-07 起超限不能新建货件 × 02-01 预留改按申请量计费） | SaaS | 运营 | | [s89-amazon-awd-capacity-allocation-readiness](entries/s89-amazon-awd-capacity-allocation-readiness.md) |
