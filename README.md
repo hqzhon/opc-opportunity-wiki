@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：98 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：99 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-98_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-99_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -70,6 +70,7 @@
 | **12-18** | Amazon FBM 退货须预付面单，7 天不处理自动退款 | [s27](wiki/entries/s27-amazon-fbm-prepaid-return-label-readiness.md) |
 | **12-21 / 2027-01-04** | UPS Daily / Retail / Ground Saver 平均净涨 5.9%，附加处理最低计费重改为 50 磅，区域附加与分区 ZIP 调整；FedEx 美国及进出口标准清单价平均涨 5.9%。不要和 USPS 1-17 的 s68 混用 | [s75](wiki/entries/s75-ups-fedex-2027-rate-readiness.md) |
 | **12-21 / 2027-01-28** | TikTok Shop 英国站珠宝配饰须补齐标签与 REACH 文件，逾期存量可能被下架 | [s55](wiki/entries/s55-tiktok-shop-jewelry-compliance-readiness.md) |
+| **12-30** | 欧盟 EUDR：向欧盟发运含牛（皮革）、可可、咖啡、棕榈油、橡胶、大豆、木材衍生品的商品须有 DDS 参考号、简化声明编号或豁免确认，否则海关可能拒入境；Amazon 称经 Lily Maas 清关的小微企业也按 12-30，不能等 2027-06-30 | [s92](wiki/entries/s92-amazon-eu-eudr-due-diligence-readiness.md) |
 | **2027-01-01** | Shopify 公开 App 须改用会过期的离线令牌 | [s33](wiki/entries/s33-shopify-expiring-offline-token-readiness.md) |
 | **2027-01-01** | Shopify 弃单恢复 URL 须获准全部四个受保护顾客字段：公开 App 已自 12-01 起执行，自定义 App 到 2027-01-01 须自助开通；未获准则 GraphQL 整查询失败，REST 静默丢链接 | [s70](wiki/entries/s70-shopify-abandoned-checkout-url-pcd-readiness.md) |
 | **2027-01-01** | Shopify Tax 免费计算额度改按终身销售额，不再每年重置，过 10 万后对已开通征收的订单收费 | [s52](wiki/entries/s52-shopify-tax-lifetime-discount-readiness.md) |
@@ -103,7 +104,7 @@
 
 ## 全部条目
 
-共 98 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 99 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -181,6 +182,7 @@
 - [Amazon 美国站 AWD 容量分配与上限检查就绪体检（12-04 一次性调额申请截止 × 01-07 起超限不能新建货件 × 02-01 预留改按申请量计费）](wiki/entries/s89-amazon-awd-capacity-allocation-readiness.md)
 - [Amazon 澳大利亚站 2027 费用调整利润体检（01-01 起 FBA/MCF 加收 2.2% 燃油附加 × 02-01 部分佣金改分档、配送与仓储调整 × 02-15 库龄附加上调）](wiki/entries/s90-amazon-au-2027-fee-readiness.md)
 - [Amazon 加拿大站 2027 费用调整利润体检（01-15 配送费平均涨 CAD 0.21 × 02-01 库龄仓储费与低库存费改规则）](wiki/entries/s91-amazon-ca-2027-fee-readiness.md)
+- [Amazon 欧盟 EUDR 尽职调查声明就绪体检（12-30 起 × 七类商品衍生品须 DDS 编号或豁免 × 走 Lily Maas 清关的小微也不能等 2027-06-30）](wiki/entries/s92-amazon-eu-eudr-due-diligence-readiness.md)
 
 #### TikTok Shop 卖家
 
@@ -251,7 +253,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 98 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 99 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 

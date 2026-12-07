@@ -102,3 +102,4 @@
 | Amazon 美国站 AWD 容量分配与上限检查就绪体检（12-04 一次性调额申请截止 × 01-07 起超限不能新建货件 × 02-01 预留改按申请量计费） | SaaS | 运营 | | [s89-amazon-awd-capacity-allocation-readiness](entries/s89-amazon-awd-capacity-allocation-readiness.md) |
 | Amazon 澳大利亚站 2027 费用调整利润体检（01-01 起 FBA/MCF 加收 2.2% 燃油附加 × 02-01 部分佣金改分档、配送与仓储调整 × 02-15 库龄附加上调） | SaaS | 运营 | | [s90-amazon-au-2027-fee-readiness](entries/s90-amazon-au-2027-fee-readiness.md) |
 | Amazon 加拿大站 2027 费用调整利润体检（01-15 配送费平均涨 CAD 0.21 × 02-01 库龄仓储费与低库存费改规则） | SaaS | 运营 | | [s91-amazon-ca-2027-fee-readiness](entries/s91-amazon-ca-2027-fee-readiness.md) |
+| Amazon 欧盟 EUDR 尽职调查声明就绪体检（12-30 起 × 七类商品衍生品须 DDS 编号或豁免 × 走 Lily Maas 清关的小微也不能等 2027-06-30） | SaaS | 运营 | | [s92-amazon-eu-eudr-due-diligence-readiness](entries/s92-amazon-eu-eudr-due-diligence-readiness.md) |
