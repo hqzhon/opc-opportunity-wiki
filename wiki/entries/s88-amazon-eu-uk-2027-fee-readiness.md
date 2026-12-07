@@ -33,7 +33,7 @@
 
 官方指向 Seller Central 的「2027 European Referral and Fulfillment by Amazon Fees」总表（通常须登录），并让卖家用 Profit Analytics 里新的 **Fee Change Comparison** 面板和 **Revenue Calculator** 看账户与单品影响。公开招商店上的现行费率卡仍可能显示旧表，交付前一定要对照客户后台的总表和比较面板。
 
-与 [s45](s45-amazon-fba-2027-fee-readiness.md) 的分工：s45 只管 **美国站** FBA（01-15 配送费、02-01 库龄仓储、低库存费）。美国 2027 方案里部分类目会失去低价 FBA，欧洲这次是把此前排除的类目加进来，方向相反，不能互套。AWD / MCF / MCD 美国费用见 [s81](s81-amazon-awd-mcd-2027-fee-readiness.md)。欧洲假日退货窗见 [s72](s72-amazon-eu-uk-holiday-returns-readiness.md)，英德法意西站 12-10 APRL 自动退款见 [s77](s77-amazon-eu-uk-aprl-auto-refund-readiness.md)，都不是本条。
+与 [s45](s45-amazon-fba-2027-fee-readiness.md) 的分工：s45 只管 **美国站** FBA（01-15 配送费、02-01 库龄仓储、低库存费）。美国 2027 方案里部分类目会失去低价 FBA，欧洲这次是把此前排除的类目加进来，方向相反，不能互套。AWD / MCF / MCD 美国费用见 [s81](s81-amazon-awd-mcd-2027-fee-readiness.md)。加拿大站 2027 调费见 [s91](s91-amazon-ca-2027-fee-readiness.md)，澳大利亚站见 [s90](s90-amazon-au-2027-fee-readiness.md)，不要把欧洲的 2% 燃油附加或 4 月仓储改期套过去。 欧洲假日退货窗见 [s72](s72-amazon-eu-uk-holiday-returns-readiness.md)，英德法意西站 12-10 APRL 自动退款见 [s77](s77-amazon-eu-uk-aprl-auto-refund-readiness.md)，都不是本条。
 
 ## 目标客户
 
