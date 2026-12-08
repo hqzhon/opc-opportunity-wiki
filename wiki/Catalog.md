@@ -103,3 +103,5 @@
 | Amazon 澳大利亚站 2027 费用调整利润体检（01-01 起 FBA/MCF 加收 2.2% 燃油附加 × 02-01 部分佣金改分档、配送与仓储调整 × 02-15 库龄附加上调） | SaaS | 运营 | | [s90-amazon-au-2027-fee-readiness](entries/s90-amazon-au-2027-fee-readiness.md) |
 | Amazon 加拿大站 2027 费用调整利润体检（01-15 配送费平均涨 CAD 0.21 × 02-01 库龄仓储费与低库存费改规则） | SaaS | 运营 | | [s91-amazon-ca-2027-fee-readiness](entries/s91-amazon-ca-2027-fee-readiness.md) |
 | Amazon 欧盟 EUDR 尽职调查声明就绪体检（12-30 起 × 七类商品衍生品须 DDS 编号或豁免 × 走 Lily Maas 清关的小微也不能等 2027-06-30） | SaaS | 运营 | | [s92-amazon-eu-eudr-due-diligence-readiness](entries/s92-amazon-eu-eudr-due-diligence-readiness.md) |
+| TikTok Shop 欧盟站 GPSR 责任人授权证明就绪体检（12-21 起 × 指定场景须交欧代合同或授权文件 × 合同须写明 TikTok Shop 与适用类目） | SaaS | 运营 | | [s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness](entries/s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness.md) |
+| TikTok Shop 美区跨境直邮保证金翻倍就绪体检（12-23 起直邮商家基础保证金 $1,500→$3,000 × 12-28 前未补足撤销直邮权限 × 不开直邮不用补） | SaaS | 运营 | | [s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness](entries/s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness.md) |

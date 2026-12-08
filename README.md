@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：99 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：101 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-99_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-101_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -67,8 +67,10 @@
 | **12-08 / 2027-01-01** | Shopify 在店面运行的 App 须声明 allowed_sources：12-08 起拒发版与提交（官方已从 12-01 延期），01-01 起公开 App 下架、自定义 App 外部安装连坐 | [s66](wiki/entries/s66-shopify-network-access-declaration-readiness.md) |
 | **12-10** | Amazon 英德法意西站：APRL 退货在途遗失或交付拒收将自动退买家；亚马逊承运可走 SAFE-T，其他快递不能向平台索赔；官方建议先签收。不要和美国站 12-18 的 s27 混用 | [s77](wiki/entries/s77-amazon-eu-uk-aprl-auto-refund-readiness.md) |
 | **12-18** | Amazon FBM 退货须预付面单，7 天不处理自动退款 | [s27](wiki/entries/s27-amazon-fbm-prepaid-return-label-readiness.md) |
+| **12-21** | TikTok Shop 欧盟站 GPSR：平台指定场景下须交欧盟责任人授权文件或合同，合同须含 TikTok Shop、适用类目、双方签章与有效期；后台、合同、标签三处须一致。不是所有欧盟店都同日截止，看后台待办 | [s93](wiki/entries/s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness.md) |
 | **12-21 / 2027-01-04** | UPS Daily / Retail / Ground Saver 平均净涨 5.9%，附加处理最低计费重改为 50 磅，区域附加与分区 ZIP 调整；FedEx 美国及进出口标准清单价平均涨 5.9%。不要和 USPS 1-17 的 s68 混用 | [s75](wiki/entries/s75-ups-fedex-2027-rate-readiness.md) |
 | **12-21 / 2027-01-28** | TikTok Shop 英国站珠宝配饰须补齐标签与 REACH 文件，逾期存量可能被下架 | [s55](wiki/entries/s55-tiktok-shop-jewelry-compliance-readiness.md) |
+| **12-23 / 12-28** | TikTok Shop 美区跨境自运营：已开直邮的店基础保证金 $1,500→$3,000，按店收取；12-28 前未补足撤销直邮权限。未开直邮或全托管不用补；欧盟跨境按区域 €400，规则不同 | [s94](wiki/entries/s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness.md) |
 | **12-30** | 欧盟 EUDR：向欧盟发运含牛（皮革）、可可、咖啡、棕榈油、橡胶、大豆、木材衍生品的商品须有 DDS 参考号、简化声明编号或豁免确认，否则海关可能拒入境；Amazon 称经 Lily Maas 清关的小微企业也按 12-30，不能等 2027-06-30 | [s92](wiki/entries/s92-amazon-eu-eudr-due-diligence-readiness.md) |
 | **2027-01-01** | Shopify 公开 App 须改用会过期的离线令牌 | [s33](wiki/entries/s33-shopify-expiring-offline-token-readiness.md) |
 | **2027-01-01** | Shopify 弃单恢复 URL 须获准全部四个受保护顾客字段：公开 App 已自 12-01 起执行，自定义 App 到 2027-01-01 须自助开通；未获准则 GraphQL 整查询失败，REST 静默丢链接 | [s70](wiki/entries/s70-shopify-abandoned-checkout-url-pcd-readiness.md) |
@@ -103,7 +105,7 @@
 
 ## 全部条目
 
-共 99 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 101 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -198,6 +200,8 @@
 - [TikTok Shop 越南与马来西亚站买家责任退货运费就绪体检（12-07 起 × 越南商城退回运费 50/50、其他卖家 100% × 马来西亚相关卖家承担往返运费 × 勿混用）](wiki/entries/s85-tiktok-shop-vn-my-buyer-fault-return-shipping-readiness.md)
 - [TikTok Shop 美国站直播拍卖发品预审就绪体检（12-03 起发布前审核主图与标题 × 锤子图/Logo/占位图不可发 × 勿套用到其他站点）](wiki/entries/s86-tiktok-shop-us-live-auction-listing-review-readiness.md)
 - [TikTok Shop 美国站 SPS 假日缓冲期就绪体检（12-04 至 12-31 四项指标每日最多降 0.3 分 × 1-01 恢复正常计算 × 勿与 s28 的 AHR 保护期混用）](wiki/entries/s87-tiktok-shop-us-sps-holiday-buffer-readiness.md)
+- [TikTok Shop 欧盟站 GPSR 责任人授权证明就绪体检（12-21 起 × 指定场景须交欧代合同或授权文件 × 合同须写明 TikTok Shop 与适用类目）](wiki/entries/s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness.md)
+- [TikTok Shop 美区跨境直邮保证金翻倍就绪体检（12-23 起直邮商家基础保证金 $1,500→$3,000 × 12-28 前未补足撤销直邮权限 × 不开直邮不用补）](wiki/entries/s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness.md)
 
 #### Etsy / Walmart / Google Merchant
 
@@ -252,7 +256,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 99 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 101 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 
