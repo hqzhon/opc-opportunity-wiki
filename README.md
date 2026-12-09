@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：101 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：102 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-101_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-102_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -71,6 +71,7 @@
 | **12-21 / 2027-01-04** | UPS Daily / Retail / Ground Saver 平均净涨 5.9%，附加处理最低计费重改为 50 磅，区域附加与分区 ZIP 调整；FedEx 美国及进出口标准清单价平均涨 5.9%。不要和 USPS 1-17 的 s68 混用 | [s75](wiki/entries/s75-ups-fedex-2027-rate-readiness.md) |
 | **12-21 / 2027-01-28** | TikTok Shop 英国站珠宝配饰须补齐标签与 REACH 文件，逾期存量可能被下架 | [s55](wiki/entries/s55-tiktok-shop-jewelry-compliance-readiness.md) |
 | **12-23 / 12-28** | TikTok Shop 美区跨境自运营：已开直邮的店基础保证金 $1,500→$3,000，按店收取；12-28 前未补足撤销直邮权限。未开直邮或全托管不用补；欧盟跨境按区域 €400，规则不同 | [s94](wiki/entries/s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness.md) |
+| **12-28** | TikTok Shop 新加坡站：12-28 00:00（GMT+8）起调整全部类目平台佣金；交易手续费维持 3.27%。第三方对比官方前后附件：多数三级类目上调，宠物用品和部分食品下调。不要套用其他东南亚站，也不要和美区直邮保证金 s94 的 12-28 混用 | [s95](wiki/entries/s95-tiktok-shop-singapore-commission-readiness.md) |
 | **12-30** | 欧盟 EUDR：向欧盟发运含牛（皮革）、可可、咖啡、棕榈油、橡胶、大豆、木材衍生品的商品须有 DDS 参考号、简化声明编号或豁免确认，否则海关可能拒入境；Amazon 称经 Lily Maas 清关的小微企业也按 12-30，不能等 2027-06-30 | [s92](wiki/entries/s92-amazon-eu-eudr-due-diligence-readiness.md) |
 | **2027-01-01** | Shopify 公开 App 须改用会过期的离线令牌 | [s33](wiki/entries/s33-shopify-expiring-offline-token-readiness.md) |
 | **2027-01-01** | Shopify 弃单恢复 URL 须获准全部四个受保护顾客字段：公开 App 已自 12-01 起执行，自定义 App 到 2027-01-01 须自助开通；未获准则 GraphQL 整查询失败，REST 静默丢链接 | [s70](wiki/entries/s70-shopify-abandoned-checkout-url-pcd-readiness.md) |
@@ -105,7 +106,7 @@
 
 ## 全部条目
 
-共 101 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 102 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -202,6 +203,7 @@
 - [TikTok Shop 美国站 SPS 假日缓冲期就绪体检（12-04 至 12-31 四项指标每日最多降 0.3 分 × 1-01 恢复正常计算 × 勿与 s28 的 AHR 保护期混用）](wiki/entries/s87-tiktok-shop-us-sps-holiday-buffer-readiness.md)
 - [TikTok Shop 欧盟站 GPSR 责任人授权证明就绪体检（12-21 起 × 指定场景须交欧代合同或授权文件 × 合同须写明 TikTok Shop 与适用类目）](wiki/entries/s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness.md)
 - [TikTok Shop 美区跨境直邮保证金翻倍就绪体检（12-23 起直邮商家基础保证金 $1,500→$3,000 × 12-28 前未补足撤销直邮权限 × 不开直邮不用补）](wiki/entries/s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness.md)
+- [TikTok Shop 新加坡站平台佣金调整利润体检（2026-12-28 起全部类目调整 × 交易手续费维持 3.27% × 按三级类目与 BXP 重算）](wiki/entries/s95-tiktok-shop-singapore-commission-readiness.md)
 
 #### Etsy / Walmart / Google Merchant
 
@@ -256,7 +258,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 101 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 102 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 

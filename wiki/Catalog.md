@@ -105,3 +105,4 @@
 | Amazon 欧盟 EUDR 尽职调查声明就绪体检（12-30 起 × 七类商品衍生品须 DDS 编号或豁免 × 走 Lily Maas 清关的小微也不能等 2027-06-30） | SaaS | 运营 | | [s92-amazon-eu-eudr-due-diligence-readiness](entries/s92-amazon-eu-eudr-due-diligence-readiness.md) |
 | TikTok Shop 欧盟站 GPSR 责任人授权证明就绪体检（12-21 起 × 指定场景须交欧代合同或授权文件 × 合同须写明 TikTok Shop 与适用类目） | SaaS | 运营 | | [s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness](entries/s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness.md) |
 | TikTok Shop 美区跨境直邮保证金翻倍就绪体检（12-23 起直邮商家基础保证金 $1,500→$3,000 × 12-28 前未补足撤销直邮权限 × 不开直邮不用补） | SaaS | 运营 | | [s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness](entries/s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness.md) |
+| TikTok Shop 新加坡站平台佣金调整利润体检（2026-12-28 起全部类目调整 × 交易手续费维持 3.27% × 按三级类目与 BXP 重算） | SaaS | 运营 | | [s95-tiktok-shop-singapore-commission-readiness](entries/s95-tiktok-shop-singapore-commission-readiness.md) |
