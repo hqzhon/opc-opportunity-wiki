@@ -1,15 +1,15 @@
-# Shopify 公开 App IP 白名单就绪体检（11-12 批量失败 × 11-20 下架 × ASN/静态 IP）
+# Shopify 公开 App IP 白名单就绪体检（11-20 下架 × 12-15 起通知商家 × 2027-01-15 卸载并永久移除 × ASN/静态 IP）
 
 | 字段 | 内容 |
 | --- | --- |
 | 市场 | SaaS / 订阅 |
 | 适配 | 技术 |
 | 优先 | 是 |
-| 更新 | 2026-11-06 |
+| 更新 | 2026-12-17 |
 
 ## 一句话
 
-帮在 Shopify App Store 上架公开 App 的独立开发者，在 **2026-11-12 / 11-20** 前把 Dev Dashboard 的 IP 白名单配好并打开 Enforcement：分清自己是静态 IP 还是 serverless/动态出口、该填 CIDR 还是 ASN+国家、Flow Send HTTP / Oxygen 店面这类会 403 的调用要不要改架构——输出「未配 / 已配未强制 / 已强制且最近 30 天流量测过」分数卡和一份可直接照做的清单。
+帮在 Shopify App Store 上架公开 App 的独立开发者，在 **2027-01-14 23:59 ET（北京时间 01-15 12:59）** 前把 Dev Dashboard 的 IP 白名单配好并打开 Enforcement，否则 App 会被卸载并永久移除：分清自己是静态 IP 还是 serverless/动态出口、该填 CIDR 还是 ASN+国家、Flow Send HTTP / Oxygen 店面这类会 403 的调用要不要改架构——输出「未配 / 已配未强制 / 已强制且最近 30 天流量测过」分数卡和一份可直接照做的清单。
 
 ## 为什么现在
 
@@ -17,8 +17,15 @@ Shopify 10-27 还只是**建议**开 IP 白名单；**2026-11-05** 起改成公�
 
 - **11-12**：未配白名单的公开 App，批量查询 / 批量变更直接失败
 - **11-20**：未配白名单的公开 App 从 App Store **下架**、禁止新安装，并在商家 Settings > Apps 里被标记
-- **2027-01-15**：商家后台看到警告
-- **2027-04-01**：该 App 的 Admin API 请求被拒（与过期离线令牌同一终态）
+
+**2026-12-11 更新**（Shopify Changelog《Public apps without an IP allowlist will be uninstalled》）取代了上面原先写的后续节点（「2027-01-15 商家后台看到警告」「2027-04-01 Admin API 请求被拒」）：
+
+- 未打开 Enforcement 的公开 App，自 **2026-11-20** 起已从 App Store 下架、禁止新安装。
+- **2026-12-14 23:59 ET** 前打开 Enforcement，可避免商家收到通知（此节点已过）。
+- **2026-12-15** 起：Shopify 通知已安装该 App 的商家，该 App 将在 30 天后从店铺移除。
+- **2027-01-15**：吊销该 App 的 API 访问，从所有商家店铺卸载，并从 Shopify App Store 永久移除。
+- 在 **2026-12-15 至 2027-01-14 23:59 ET** 之间补开 Enforcement 的，App 保留安装，商家后台的通知会被撤掉；但部分商家可能已经看到通知后自行卸载。
+- 查找受影响 App：Dev Dashboard → Apps 列表 → 按 Alerts「IP allowlist required」筛选。
 
 不受本条公开 App 时间表约束：商家在 Dev Dashboard 或后台自建的 App；自定义 App 另有时间表（2026-11-11 新公告：装在外部店铺上的须在 11-20 新装 / 2027-01-01 存量前配好，见 [s47](s47-shopify-custom-app-ip-allowlist-readiness.md)）。配置路径：Dev Dashboard → Settings → IP allowlist → Manage；静态出口填 IP/CIDR，serverless/动态出口填 Networks/ASN + 建议勾选国家；用最近 30 天流量跑 Test，再打开 Enforcement，并在白名单外发一次请求确认拿到 403。
 
@@ -50,5 +57,6 @@ Shopify 10-27 还只是**建议**开 IP 白名单；**2026-11-05** 起改成公�
 
 - [Shopify Changelog: IP allowlists are now required for public apps（2026-11-05）](https://shopify.dev/changelog/posts/ip-allowlists-are-now-required-for-public-apps)
 - [Shopify Changelog Blog: App security updates — IP allowlist is now required（10-27 建议 → 11-05 强制；与过期令牌对照表）](https://shopify.dev/changelog/blog/app-security-updates-ip-allowlist-is-now-required)
+- [Shopify Changelog: Public apps without an IP allowlist will be uninstalled（2026-12-11：12-15 起通知商家，2027-01-15 卸载并永久移除）](https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled)
 - [Shopify Dev Docs: Restrict API access with an IP allowlist（设置、CIDR/ASN 规则、Flow/Oxygen 不兼容、测试与 Enforcement）](https://shopify.dev/docs/apps/build/dev-dashboard/ip-allowlist)
 - 相关但独立：[s33 Shopify 公开 App 过期离线令牌迁移体检](s33-shopify-expiring-offline-token-readiness.md)

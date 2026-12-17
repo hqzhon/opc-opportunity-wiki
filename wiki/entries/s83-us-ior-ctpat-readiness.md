@@ -5,7 +5,7 @@
 | 市场 | SaaS / 订阅 |
 | 适配 | 运营 |
 | 优先 | |
-| 更新 | 2026-11-30 |
+| 更新 | 2026-12-17 |
 
 ## 一句话
 
@@ -18,6 +18,12 @@ CBP 于 2026-11-06 发布临时最终规则（Interim Final Rule，91 FR 69977�
 Amazon 已在 Seller Central 官方论坛发文提醒卖家：先向货代要书面答复。美国 IOR 须同时满足三项——是美国公司、位于美国，以及由美国公民或绿卡持有人至少 51% 所有并控制，或在美国拥有重要不动产；**仅有美国地址不够**。规则按货物在美国**清关当日**计算，包含已经在途、但 01-05 当天或之后才清关的货。不符合要求的进口可能被拒。Amazon 写明：改货代或换报关行可能要几周，建议现在就查。
 
 CBP 允许报关行申请把「核实客户是否为美国 IOR」的内部核验与记录保存义务延迟到 **2027-05-06**，这只针对报关行的核验手续，**并不把 01-05 的入境规则本身延后**；官方也写明，获准延期并不免除新的申报字段。不要把 5 月 6 日当成卖家的宽限期。
+
+**2026-12-11 补充**：CBP 在同一主题页宣布对初期实施采取弹性安排，规则仍 **2027-01-05** 生效：
+
+- **分阶段执行**：01-05 起 IOR 须申报自己是美国 IOR 还是外国 IOR；到 **2027-05-05** 为止，ACE 只发出警告信息，不拒收申报。
+- **报关行临时豁免**：过渡期内，外国 IOR 可暂用 **CTPAT certified（已认证）或 CTPAT validated（已验证）** 的报关行进口；报关行须在 CBP 另行公布的截止日前提交 CTPAT 申请才有资格享受这项临时豁免，该截止日尚未公布。
+- 这降低了 01-05 当天被直接拒收的风险，但**规则没有取消**，05-05 之后警告期结束。05-05（ACE 警告期结束）与 05-06（报关行核验与记录保存义务的延期终点）是两项不同安排，不要混写。
 
 对一人公司来说，切口很具体：卖家通常不知道自己的 IOR 是谁（常常是货代），也分不清「持牌报关行」和「CTPAT 已验证报关行」。两周内可以按 Amazon 给的三个问题出一份书面核对清单，对照 CBP 名单，标出「已合规 / 须换报关行 / 须换货代 / 证据不足」。
 
@@ -52,4 +58,5 @@ CBP 允许报关行申请把「核实客户是否为美国 IOR」的内部核验
 - [CBP：宣布对外国进口记录人提出更高要求（新闻稿，2026-11-05）](https://www.cbp.gov/newsroom/national-media-release/cbp-announces-heightened-requirements-foreign-importers-record)
 - [CBP：Strengthening Customs Enforcement（资格判定、申报字段与 FAQ）](https://www.cbp.gov/trade/strengthening-customs-enforcement)
 - [CBP：Delayed Compliance（报关行核验延期至 2027-05-06，不免除申报字段）](https://www.cbp.gov/trade/strengthening-customs-enforcement/delayed-compliance)
+- [CBP：Heightened Requirements for Foreign Importers of Record（2026-12-11 宣布初期实施弹性：ACE 到 2027-05-05 只发警告；过渡期可用 CTPAT certified 或 validated 报关行）](https://www.cbp.gov/trade/strengthening-customs-enforcement/heightened-requirements-foreign-importers-record)
 - [CBP：Foreign IOR IFR Reference Guide](https://www.cbp.gov/document/guidance/foreign-importer-record-interim-final-rule-reference-guide)

@@ -79,11 +79,12 @@
 | **2027-01-01** | DHL Express 美国账户 Time Definite 平均涨 5.9%；燃油附加改按每周 EIA USGC 即期计价；高风险附加改按票最低额或按公斤取高。不要和 UPS 12-21、FedEx 1-04 的 s75 或 USPS 1-17 的 s68 混用 | [s76](wiki/entries/s76-dhl-express-2027-us-rate-readiness.md) |
 | **2027-01-01 / 02-01 / 02-15** | Amazon 澳大利亚站：01-01 起对 FBA/MCF 配送费加收 2.2% 燃油与物流附加；02-01 起仅电子配件和家电厨电销售佣金改分档，并调整部分重量档配送费、月度仓储和 Easy Ship；02-15 起上调库龄附加并新增 6–9 个月档。不要和美国站 s45、加拿大站 s91 或欧洲站 s88 混用 | [s90](wiki/entries/s90-amazon-au-2027-fee-readiness.md) |
 | **2027-01-01 / 2027-02-22** | 加州 1-01、纽约 2-22 起禁止销售将 AI 陪伴聊天功能嵌入或整合进儿童玩具的产品；加州玩具年龄线是 16 岁以下，纽约指向 12 岁及以下，定义不可混用。不要只按纽约新闻稿里的「联网」来圈产品 | [s84](wiki/entries/s84-ny-ca-ai-chatbot-toy-sales-readiness.md) |
-| **2027-01-05** | 美国入境：不满足美国 IOR 资格的外国进口记录人，须自身为 CTPAT 验证成员或指定 CTPAT 已验证报关行申报；按清关日计算，在途货也算。不要和 s35 邮政小包 01-20 的 Entry Type 13 混用，也不要把报关行核验可延到 05-06 当成卖家宽限期 | [s83](wiki/entries/s83-us-ior-ctpat-readiness.md) |
+| **2027-01-05** | 美国入境：不满足美国 IOR 资格的外国进口记录人，须自身为 CTPAT 验证成员或指定 CTPAT 已验证报关行申报；按清关日计算，在途货也算。不要和 s35 邮政小包 01-20 的 Entry Type 13 混用，也不要把报关行核验可延到 05-06 当成卖家宽限期。CBP 12-11 宣布初期弹性：到 2027-05-05 ACE 只发警告，过渡期外国 IOR 可暂用 CTPAT 已认证或已验证的报关行，规则未取消 | [s83](wiki/entries/s83-us-ior-ctpat-readiness.md) |
 | **2027-01-07 / 02-01** | Amazon 美国站 AWD：12-04 一次性调额申请已截止；01-07 起新货件若超过该设施类型（标准 / 托盘可装）的总容量则无法创建；02-01 起仓储预留按申请容量计费（用不满也要付）。不要和 s81 的费率调整或 s45 的 FBA Capacity Manager 混用，也不要加总两个池的剩余容量 | [s89](wiki/entries/s89-amazon-awd-capacity-allocation-readiness.md) |
 | **2027-01** | Walmart 单品卖家责任退货率高会被单独下架 | [s44](wiki/entries/s44-walmart-item-return-rate-readiness.md) |
 | **2027-01-11** | Amazon 单 ASIN 捆绑须原厂包装；多数被判定不合规的 listing 从违规通知起有 30 天整改或清库，品牌方举报可能没有宽限期；01-11 当天没通知不等于合规 | [s34](wiki/entries/s34-amazon-bundle-manufacturer-packaging-readiness.md) |
 | **2027-01-12** | Apple 年龄分级问卷须完成 Shared Location 与 Dating and Relationships 声明，约会类最低 18+ | [s62](wiki/entries/s62-apple-age-rating-descriptors-readiness.md) |
+| **2027-01-14 23:59 ET（北京时间 01-15 12:59）** | Shopify 公开 App 未打开 IP 白名单 Enforcement：12-15 起 Shopify 通知已安装该 App 的商家 30 天后移除；2027-01-15 吊销 API 访问、从所有商家店铺卸载并从 App Store 永久移除。01-14 23:59 ET 前补开的，App 保留、商家通知撤掉。不要和自定义 App 的 s47（2027-01-01）混用 | [s37](wiki/entries/s37-shopify-ip-allowlist-readiness.md) |
 | **2027-01-15 / 02-01** | Amazon FBA 配送费上调、仓储费改按库龄计 | [s45](wiki/entries/s45-amazon-fba-2027-fee-readiness.md) |
 | **2027-01-15 / 02-01** | Amazon 加拿大站：01-15 起 FBA 配送费平均每件涨 CAD 0.21（约售价 0.6%）；02-01 起取消仓储利用率附加，把库龄附加并入按库龄月费，低库存费改按 28 天供应量。燃油附加维持不变，但公开帖未写比例。不要套用美国站 s45 的 $0.19 或澳洲站 s90 的 2.2% | [s91](wiki/entries/s91-amazon-ca-2027-fee-readiness.md) |
 | **2027-01-15 / 04-01** | Amazon 欧洲站与英国站：01-15 起低价 FBA 扩到此前排除的七个类目，家纺地毯 ≤£20/€20 销售佣金 15%→8%；英国信封/小包裹/标准包裹配送费平均降 £0.12/£0.21/£0.22，其他欧洲站（瑞典除外）低价 FBA/信封/小包裹平均涨 €0.10/€0.11/€0.05；04-01 起仓储费改为按库龄的统一月费。不要和美国站 s45 混用（美国燃油附加是 3.5%，仓储改期是 2-01） | [s88](wiki/entries/s88-amazon-eu-uk-2027-fee-readiness.md) |
@@ -150,7 +151,7 @@
 - [★ Managed Markets 保价一口价运费就绪体检](wiki/entries/s18-mm-flat-rate-shipping.md)
 - [★ Shop Promise 就绪体检（US 履约徽章 × Catalog 排序信号）](wiki/entries/s21-shop-promise-readiness.md)
 - [★ Shopify 公开 App 过期离线令牌迁移体检（01-01 下架 × 01-15 商家警告 × 04-01 返回 403）](wiki/entries/s33-shopify-expiring-offline-token-readiness.md)
-- [★ Shopify 公开 App IP 白名单就绪体检（11-12 批量失败 × 11-20 下架 × ASN/静态 IP）](wiki/entries/s37-shopify-ip-allowlist-readiness.md)
+- [★ Shopify 公开 App IP 白名单就绪体检（11-20 下架 × 12-15 起通知商家 × 2027-01-15 卸载并永久移除 × ASN/静态 IP）](wiki/entries/s37-shopify-ip-allowlist-readiness.md)
 - [★ Shopify 自定义 App IP 白名单就绪体检（11-20 新装须配 × 2027-01-01 存量须配 × 漏一个连坐全部）](wiki/entries/s47-shopify-custom-app-ip-allowlist-readiness.md)
 - [Shopify 按市场配运费迁移体检（自动迁移进行中 × 多费率改取最高 × 2027-07-01 不可退出）](wiki/entries/s49-shopify-market-driven-shipping-readiness.md)
 - [Shopify Tax 免费额度改按终身销售额就绪体检（2027-01-01 起不再每年重置 × 10 万门槛 × 超线按单计费）](wiki/entries/s52-shopify-tax-lifetime-discount-readiness.md)
@@ -231,7 +232,7 @@
 
 - [★ Stripe 订阅暂停留存就绪体检（Portal pause × flexible billing × auto-pause）](wiki/entries/s25-stripe-pause-retention-readiness.md)
 - [★ Stripe Radar 续费筛查计费就绪体检（10-21 续费计费 × 01-22 试用结束 × Lite 还是 Standard）](wiki/entries/s30-stripe-radar-renewal-cost-readiness.md)
-- [★ Apple 订阅多席位就绪体检（10-22 默认开启 × 关错开关会停续费 × 冬季群组购买）](wiki/entries/s31-apple-multiseat-subscription-readiness.md)
+- [★ Apple 订阅多席位就绪体检（10-22 默认开启 × 关错开关会停续费 × 12-14 群组购买已上线）](wiki/entries/s31-apple-multiseat-subscription-readiness.md)
 - [★ Google Play 拒付成本就绪体检（8-03 后订单由开发者承担 × 24 小时 ReviewRefund × 只认第一次回应）](wiki/entries/s32-google-play-chargeback-review-readiness.md)
 - [★ Apple 订阅取消挽留消息就绪体检（11-04 上线 × 取消流程文案/优惠 × 审核禁写价格）](wiki/entries/s40-apple-retention-messages-readiness.md)
 - [Google Play 美区外链下载上报与服务费就绪体检（2027-02-01 须上报成功下载并缴费 × 游戏 $3.65 / 应用 $2.85 × 外链后 24 小时）](wiki/entries/s53-google-play-external-link-fee-readiness.md)

@@ -41,13 +41,13 @@
 | TikTok Shop 账户健康分 BFCM 就绪体检（11-04 新扣分 × 保护期只停处罚 × 12-08 回归） | SaaS | 运营 | 是 | [s28-tiktok-shop-ahr-bfcm-readiness](entries/s28-tiktok-shop-ahr-bfcm-readiness.md) |
 | Etsy 商品图与 AI 新规就绪体检（一张未修图 × AI 教程禁售 × 不符被判退款） | SaaS | 运营 | 是 | [s29-etsy-listing-image-ai-readiness](entries/s29-etsy-listing-image-ai-readiness.md) |
 | Stripe Radar 续费筛查计费就绪体检（10-21 续费计费 × 01-22 试用结束 × Lite 还是 Standard） | SaaS | 技术 | 是 | [s30-stripe-radar-renewal-cost-readiness](entries/s30-stripe-radar-renewal-cost-readiness.md) |
-| Apple 订阅多席位就绪体检（10-22 默认开启 × 关错开关会停续费 × 冬季群组购买） | SaaS | 技术 | 是 | [s31-apple-multiseat-subscription-readiness](entries/s31-apple-multiseat-subscription-readiness.md) |
+| Apple 订阅多席位就绪体检（10-22 默认开启 × 关错开关会停续费 × 12-14 群组购买已上线） | SaaS | 技术 | 是 | [s31-apple-multiseat-subscription-readiness](entries/s31-apple-multiseat-subscription-readiness.md) |
 | Google Play 拒付成本就绪体检（8-03 后订单由开发者承担 × 24 小时 ReviewRefund × 只认第一次回应） | SaaS | 技术 | 是 | [s32-google-play-chargeback-review-readiness](entries/s32-google-play-chargeback-review-readiness.md) |
 | Shopify 公开 App 过期离线令牌迁移体检（01-01 下架 × 01-15 商家警告 × 04-01 返回 403） | SaaS | 技术 | 是 | [s33-shopify-expiring-offline-token-readiness](entries/s33-shopify-expiring-offline-token-readiness.md) |
 | Amazon 捆绑商品原厂包装新规体检（01-11 起 × 授权信 × 多数违规通知后有 30 天宽限期） | SaaS | 运营 | 是 | [s34-amazon-bundle-manufacturer-packaging-readiness](entries/s34-amazon-bundle-manufacturer-packaging-readiness.md) |
 | 美国邮政小包 Entry Type 13 就绪体检（01-20 起 × 301 关税与 FDA/CPSC 类商品 × 缺数据被扣或退回） | SaaS | 运营 | 是 | [s35-us-postal-entry-type13-readiness](entries/s35-us-postal-entry-type13-readiness.md) |
 | Amazon 安全类目百万责任险就绪体检（11-02 起 × 不论销量 × 中国卖家须走 AIA） | SaaS | 运营 | 是 | [s36-amazon-liability-insurance-readiness](entries/s36-amazon-liability-insurance-readiness.md) |
-| Shopify 公开 App IP 白名单就绪体检（11-12 批量失败 × 11-20 下架 × ASN/静态 IP） | SaaS | 技术 | 是 | [s37-shopify-ip-allowlist-readiness](entries/s37-shopify-ip-allowlist-readiness.md) |
+| Shopify 公开 App IP 白名单就绪体检（11-20 下架 × 12-15 起通知商家 × 2027-01-15 卸载并永久移除 × ASN/静态 IP） | SaaS | 技术 | 是 | [s37-shopify-ip-allowlist-readiness](entries/s37-shopify-ip-allowlist-readiness.md) |
 | TikTok Shop 美区电子品类责任险就绪体检（$10k 月 GMV × BD TikTok USA LLC × 持续维持） | SaaS | 运营 | 是 | [s38-tiktok-shop-liability-insurance-readiness](entries/s38-tiktok-shop-liability-insurance-readiness.md) |
 | TikTok Shop API 取消单计入 SFCR 就绪体检（11-02 起 × IM 取消卡 24h × ≤2.5%） | SaaS | 皆可 | 是 | [s39-tiktok-shop-api-sfcr-readiness](entries/s39-tiktok-shop-api-sfcr-readiness.md) |
 | Apple 订阅取消挽留消息就绪体检（11-04 上线 × 取消流程文案/优惠 × 审核禁写价格） | SaaS | 皆可 | 是 | [s40-apple-retention-messages-readiness](entries/s40-apple-retention-messages-readiness.md) |
