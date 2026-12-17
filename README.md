@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：102 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：103 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-102_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-103_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -87,6 +87,7 @@
 | **2027-01-14 23:59 ET（北京时间 01-15 12:59）** | Shopify 公开 App 未打开 IP 白名单 Enforcement：12-15 起 Shopify 通知已安装该 App 的商家 30 天后移除；2027-01-15 吊销 API 访问、从所有商家店铺卸载并从 App Store 永久移除。01-14 23:59 ET 前补开的，App 保留、商家通知撤掉。不要和自定义 App 的 s47（2027-01-01）混用 | [s37](wiki/entries/s37-shopify-ip-allowlist-readiness.md) |
 | **2027-01-15 / 02-01** | Amazon FBA 配送费上调、仓储费改按库龄计 | [s45](wiki/entries/s45-amazon-fba-2027-fee-readiness.md) |
 | **2027-01-15 / 02-01** | Amazon 加拿大站：01-15 起 FBA 配送费平均每件涨 CAD 0.21（约售价 0.6%）；02-01 起取消仓储利用率附加，把库龄附加并入按库龄月费，低库存费改按 28 天供应量。燃油附加维持不变，但公开帖未写比例。不要套用美国站 s45 的 $0.19 或澳洲站 s90 的 2.2% | [s91](wiki/entries/s91-amazon-ca-2027-fee-readiness.md) |
+| **2027-01-15 / 02-01 / 04-01** | Amazon 日本站：01-15 起部分标准尺寸与特大型 FBA 配送费下调（标准尺寸平均每件降 27 日元），小型尺寸条件放宽，美妆、食品、母婴、宠物、家居厨房、文具 6 类低价费率上限从 1,000 提到 1,500 日元；02-01 起低库存费免除 12 个月；04-01 起 15 个类目 750 日元以上销售佣金上调 0.7 个百分点，仓储加价起点从第 271 天提前到第 181 天。不要套用美国站 s45 或加拿大站 s91 的上调口径 | [s96](wiki/entries/s96-amazon-jp-2027-fee-readiness.md) |
 | **2027-01-15 / 04-01** | Amazon 欧洲站与英国站：01-15 起低价 FBA 扩到此前排除的七个类目，家纺地毯 ≤£20/€20 销售佣金 15%→8%；英国信封/小包裹/标准包裹配送费平均降 £0.12/£0.21/£0.22，其他欧洲站（瑞典除外）低价 FBA/信封/小包裹平均涨 €0.10/€0.11/€0.05；04-01 起仓储费改为按库龄的统一月费。不要和美国站 s45 混用（美国燃油附加是 3.5%，仓储改期是 2-01） | [s88](wiki/entries/s88-amazon-eu-uk-2027-fee-readiness.md) |
 | **2027-01-17** | 美国邮政商业件平均涨 5.9%，并加收 11% 燃油附加；USPS Ship / APV 短付按欠付额加收 20% 再计价费 | [s68](wiki/entries/s68-usps-2027-price-repricing-readiness.md) |
 | **2027-01-18 / 01-31** | Amazon Ads 旧 Sponsored Ads / DVA+ 报表页：1-18 起不能新建或编辑、改为只读并继续投递，1-31 关闭并永久删除未迁移的保存报表、定期报表和历史数据。不要用仍写着 12-31 的 What's New | [s78](wiki/entries/s78-amazon-ads-unified-reporting-migration-readiness.md) |
@@ -107,7 +108,7 @@
 
 ## 全部条目
 
-共 102 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 103 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -186,6 +187,7 @@
 - [Amazon 澳大利亚站 2027 费用调整利润体检（01-01 起 FBA/MCF 加收 2.2% 燃油附加 × 02-01 部分佣金改分档、配送与仓储调整 × 02-15 库龄附加上调）](wiki/entries/s90-amazon-au-2027-fee-readiness.md)
 - [Amazon 加拿大站 2027 费用调整利润体检（01-15 配送费平均涨 CAD 0.21 × 02-01 库龄仓储费与低库存费改规则）](wiki/entries/s91-amazon-ca-2027-fee-readiness.md)
 - [Amazon 欧盟 EUDR 尽职调查声明就绪体检（12-30 起 × 七类商品衍生品须 DDS 编号或豁免 × 走 Lily Maas 清关的小微也不能等 2027-06-30）](wiki/entries/s92-amazon-eu-eudr-due-diligence-readiness.md)
+- [Amazon 日本站 2027 费用调整利润体检（01-15 FBA 配送费下调 × 02-01 低库存费免除 12 个月 × 04-01 销售佣金上调与 181 天库龄仓储）](wiki/entries/s96-amazon-jp-2027-fee-readiness.md)
 
 #### TikTok Shop 卖家
 
@@ -259,7 +261,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 102 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 103 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 

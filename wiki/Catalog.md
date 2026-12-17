@@ -106,3 +106,4 @@
 | TikTok Shop 欧盟站 GPSR 责任人授权证明就绪体检（12-21 起 × 指定场景须交欧代合同或授权文件 × 合同须写明 TikTok Shop 与适用类目） | SaaS | 运营 | | [s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness](entries/s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness.md) |
 | TikTok Shop 美区跨境直邮保证金翻倍就绪体检（12-23 起直邮商家基础保证金 $1,500→$3,000 × 12-28 前未补足撤销直邮权限 × 不开直邮不用补） | SaaS | 运营 | | [s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness](entries/s94-tiktok-shop-us-cross-border-direct-ship-deposit-readiness.md) |
 | TikTok Shop 新加坡站平台佣金调整利润体检（2026-12-28 起全部类目调整 × 交易手续费维持 3.27% × 按三级类目与 BXP 重算） | SaaS | 运营 | | [s95-tiktok-shop-singapore-commission-readiness](entries/s95-tiktok-shop-singapore-commission-readiness.md) |
+| Amazon 日本站 2027 费用调整利润体检（01-15 FBA 配送费下调 × 02-01 低库存费免除 12 个月 × 04-01 销售佣金上调与 181 天库龄仓储） | SaaS | 运营 | | [s96-amazon-jp-2027-fee-readiness](entries/s96-amazon-jp-2027-fee-readiness.md) |
