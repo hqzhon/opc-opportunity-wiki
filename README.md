@@ -62,8 +62,7 @@
 | **11-11 起 / 11-19 起 / 2027-01-31** | TikTok Shop 欧盟八站：德/西/法/爱/意 11-11 至 12-31、比/荷/波 11-19 至 12-31 的合格订单可退到 1-31；二手、珠宝、电子和拍卖仍为 14 天；不要套用英区 11-06 或美区 2-10 | [s79](wiki/entries/s79-tiktok-shop-eu-holiday-returns-readiness.md) |
 | **11-16 起** | Amazon 充电锂电智能硬件须经授权 TIC 送检，通知已发完，不合规 Listing 可能被下架 | [s51](wiki/entries/s51-amazon-lithium-battery-tic-readiness.md) |
 | **11-20 / 2027-01-01** | Shopify 自定义 App 装到客户店须配 IP 白名单，漏一个影响全部外部安装 | [s47](wiki/entries/s47-shopify-custom-app-ip-allowlist-readiness.md) |
-| **12-02 / 2027-03-31** | Lemon Squeezy 关停：12-02 迁移工具已上线，3-31 停止处理交易（含续费）且不延期；用量计费与 PayPal 订阅不能按原方式迁移 | [s64](wiki/entries/s64-lemon-squeezy-migration-readiness.md)
-- [英国 DMCC 消费者订阅新规就绪体检（2027-01-01 起新签合同适用 × 结账直显关键信息 × 续费提醒与 14 天续费冷静期 × 在线便捷退订）](wiki/entries/s97-uk-dmcc-subscription-rules-readiness.md) |
+| **12-02 / 2027-03-31** | Lemon Squeezy 关停：12-02 迁移工具已上线，3-31 停止处理交易（含续费）且不延期；用量计费与 PayPal 订阅不能按原方式迁移 | [s64](wiki/entries/s64-lemon-squeezy-migration-readiness.md) |
 | **12-04 / 12-31** | TikTok Shop 美国站店铺表现分（SPS）：发货时效、运输时效、卖家责任取消率、售后处理时长四项指标，12-04 至 12-31 每日最多降 0.3 分，1-01 起恢复正常计算；11-13 至 12-03 的「不降分」到 12-03 结束。不要把它当成 s28 的账户健康分保护期（12-08 处罚回归） | [s87](wiki/entries/s87-tiktok-shop-us-sps-holiday-buffer-readiness.md) |
 | **12-08 / 2027-01-01** | Shopify 在店面运行的 App 须声明 allowed_sources：12-08 起拒发版与提交（官方已从 12-01 延期），01-01 起公开 App 下架、自定义 App 外部安装连坐 | [s66](wiki/entries/s66-shopify-network-access-declaration-readiness.md) |
 | **12-10** | Amazon 英德法意西站：APRL 退货在途遗失或交付拒收将自动退买家；亚马逊承运可走 SAFE-T，其他快递不能向平台索赔；官方建议先签收。不要和美国站 12-18 的 s27 混用 | [s77](wiki/entries/s77-amazon-eu-uk-aprl-auto-refund-readiness.md) |
@@ -246,6 +245,7 @@
 - [Apple 年龄分级新内容描述就绪体检（2027-01-12 前须完成 Shared Location 与 Dating and Relationships 声明 × 约会类至少 18+）](wiki/entries/s62-apple-age-rating-descriptors-readiness.md)
 - [Apple 中国大陆 AIGC 与安全评估合规就绪体检（2027-01-31 前现有应用须完成并核验声明否则中国区不可售 × 无相关功能也须选 No）](wiki/entries/s63-apple-china-aigc-security-assessment-readiness.md)
 - [Lemon Squeezy 关停迁移就绪体检（12-02 迁移工具已上线 × 2027-03-31 停止处理交易含续费且不延期 × 用量计费订阅不能迁）](wiki/entries/s64-lemon-squeezy-migration-readiness.md)
+- [英国 DMCC 消费者订阅新规就绪体检（2027-01-01 起新签合同适用 × 结账直显关键信息 × 续费提醒与 14 天续费冷静期 × 在线便捷退订）](wiki/entries/s97-uk-dmcc-subscription-rules-readiness.md)
 
 ### 其他导航
 
