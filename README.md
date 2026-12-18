@@ -6,10 +6,10 @@
 
 **平台每改一次规则，就有一批卖家需要有人帮他们查一遍——这就是一个人能接的单。**
 
-跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：104 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
+跨境电商 / 独立站 × SaaS / 订阅的一人公司机会库：105 篇，**每日更新**，每篇都写清给谁、为什么现在、两周怎么起步、怎么收钱。
 
 [![每日更新](https://img.shields.io/badge/更新-每日-brightgreen)](wiki/digests/)
-[![条目](https://img.shields.io/badge/条目-104_篇-blue)](#全部条目)
+[![条目](https://img.shields.io/badge/条目-105_篇-blue)](#全部条目)
 [![Last commit](https://img.shields.io/github/last-commit/hqzhon/opc-opportunity-wiki)](https://github.com/hqzhon/opc-opportunity-wiki/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
@@ -65,7 +65,6 @@
 | **12-02 / 2027-03-31** | Lemon Squeezy 关停：12-02 迁移工具已上线，3-31 停止处理交易（含续费）且不延期；用量计费与 PayPal 订阅不能按原方式迁移 | [s64](wiki/entries/s64-lemon-squeezy-migration-readiness.md) |
 | **12-04 / 12-31** | TikTok Shop 美国站店铺表现分（SPS）：发货时效、运输时效、卖家责任取消率、售后处理时长四项指标，12-04 至 12-31 每日最多降 0.3 分，1-01 起恢复正常计算；11-13 至 12-03 的「不降分」到 12-03 结束。不要把它当成 s28 的账户健康分保护期（12-08 处罚回归） | [s87](wiki/entries/s87-tiktok-shop-us-sps-holiday-buffer-readiness.md) |
 | **12-08 / 2027-01-01** | Shopify 在店面运行的 App 须声明 allowed_sources：12-08 起拒发版与提交（官方已从 12-01 延期），01-01 起公开 App 下架、自定义 App 外部安装连坐 | [s66](wiki/entries/s66-shopify-network-access-declaration-readiness.md) |
-| **12-10** | Amazon 英德法意西站：APRL 退货在途遗失或交付拒收将自动退买家；亚马逊承运可走 SAFE-T，其他快递不能向平台索赔；官方建议先签收。不要和美国站 12-18 的 s27 混用 | [s77](wiki/entries/s77-amazon-eu-uk-aprl-auto-refund-readiness.md) |
 | **12-18** | Amazon FBM 退货须预付面单，7 天不处理自动退款 | [s27](wiki/entries/s27-amazon-fbm-prepaid-return-label-readiness.md) |
 | **12-21** | TikTok Shop 欧盟站 GPSR：平台指定场景下须交欧盟责任人授权文件或合同，合同须含 TikTok Shop、适用类目、双方签章与有效期；后台、合同、标签三处须一致。不是所有欧盟店都同日截止，看后台待办 | [s93](wiki/entries/s93-tiktok-shop-eu-gpsr-responsible-person-proof-readiness.md) |
 | **12-21 / 2027-01-04** | UPS Daily / Retail / Ground Saver 平均净涨 5.9%，附加处理最低计费重改为 50 磅，区域附加与分区 ZIP 调整；FedEx 美国及进出口标准清单价平均涨 5.9%。不要和 USPS 1-17 的 s68 混用 | [s75](wiki/entries/s75-ups-fedex-2027-rate-readiness.md) |
@@ -78,6 +77,7 @@
 | **2027-01-01** | Shopify Tax 免费计算额度改按终身销售额，不再每年重置，过 10 万后对已开通征收的订单收费 | [s52](wiki/entries/s52-shopify-tax-lifetime-discount-readiness.md) |
 | **2027-01-01** | DHL Express 美国账户 Time Definite 平均涨 5.9%；燃油附加改按每周 EIA USGC 即期计价；高风险附加改按票最低额或按公斤取高。不要和 UPS 12-21、FedEx 1-04 的 s75 或 USPS 1-17 的 s68 混用 | [s76](wiki/entries/s76-dhl-express-2027-us-rate-readiness.md) |
 | **2027-01-01** | 英国 DMCC 消费者订阅新规（SI 2026/1275）：1-01 起向英国 B2C 消费者新签的订阅（含海外独立站订阅盒、SaaS、应用）须结账直显关键信息（不能仅放链接）、发法定续费提醒（试用转付费 / 每 6 个月 / 12 个月以上年付）、提供 14 天续费冷静期并单发通知、支持在线便捷退订与 24 小时终止确认；CMA 最高罚全球年营业额 10% | [s97](wiki/entries/s97-uk-dmcc-subscription-rules-readiness.md) |
+| **2027-01-01** | 美国加州（SB 122，CDTFA 应急条例 12-10 获批）与科罗拉多州（HB 26-1223）：两州同步将 SaaS 与远程访问预编软件纳入销售税。加州按月自动续费 1-01 起即应税、设四级地址与 12 个月历史地址推定及 MPU 证书；科州仅豁免定制软件与双方签字的谈判许可协议（click-through 不豁免），自治市另查 | [s98](wiki/entries/s98-us-ca-co-saas-sales-tax-readiness.md) |
 | **2027-01-01 / 02-01 / 02-15** | Amazon 澳大利亚站：01-01 起对 FBA/MCF 配送费加收 2.2% 燃油与物流附加；02-01 起仅电子配件和家电厨电销售佣金改分档，并调整部分重量档配送费、月度仓储和 Easy Ship；02-15 起上调库龄附加并新增 6–9 个月档。不要和美国站 s45、加拿大站 s91 或欧洲站 s88 混用 | [s90](wiki/entries/s90-amazon-au-2027-fee-readiness.md) |
 | **2027-01-01 / 2027-02-22** | 加州 1-01、纽约 2-22 起禁止销售将 AI 陪伴聊天功能嵌入或整合进儿童玩具的产品；加州玩具年龄线是 16 岁以下，纽约指向 12 岁及以下，定义不可混用。不要只按纽约新闻稿里的「联网」来圈产品 | [s84](wiki/entries/s84-ny-ca-ai-chatbot-toy-sales-readiness.md) |
 | **2027-01-05** | 美国入境：不满足美国 IOR 资格的外国进口记录人，须自身为 CTPAT 验证成员或指定 CTPAT 已验证报关行申报；按清关日计算，在途货也算。不要和 s35 邮政小包 01-20 的 Entry Type 13 混用，也不要把报关行核验可延到 05-06 当成卖家宽限期。CBP 12-11 宣布初期弹性：到 2027-05-05 ACE 只发警告，过渡期外国 IOR 可暂用 CTPAT 已认证或已验证的报关行，规则未取消 | [s83](wiki/entries/s83-us-ior-ctpat-readiness.md) |
@@ -109,7 +109,7 @@
 
 ## 全部条目
 
-共 104 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
+共 105 篇，按市场分组、组内按平台细分，一篇不漏。★ 为 [Catalog](wiki/Catalog.md) 中的优先验证方向。
 
 <!-- 新条目：加到对应市场与平台小节末尾，并更新上方篇数与徽章 -->
 ### 跨境电商 / 独立站
@@ -246,6 +246,7 @@
 - [Apple 中国大陆 AIGC 与安全评估合规就绪体检（2027-01-31 前现有应用须完成并核验声明否则中国区不可售 × 无相关功能也须选 No）](wiki/entries/s63-apple-china-aigc-security-assessment-readiness.md)
 - [Lemon Squeezy 关停迁移就绪体检（12-02 迁移工具已上线 × 2027-03-31 停止处理交易含续费且不延期 × 用量计费订阅不能迁）](wiki/entries/s64-lemon-squeezy-migration-readiness.md)
 - [英国 DMCC 消费者订阅新规就绪体检（2027-01-01 起新签合同适用 × 结账直显关键信息 × 续费提醒与 14 天续费冷静期 × 在线便捷退订）](wiki/entries/s97-uk-dmcc-subscription-rules-readiness.md)
+- [美国加州与科罗拉多州 SaaS 销售税就绪体检（2027-01-01 起两州同步开征 × 加州应急条例 12-10 获批 × 按月续费不豁免 × 科州仅签字谈判协议可免）](wiki/entries/s98-us-ca-co-saas-sales-tax-readiness.md)
 
 ### 其他导航
 
@@ -263,7 +264,7 @@
 
 ## English
 
-**One-Person Company Opportunity Wiki**: 104 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
+**One-Person Company Opportunity Wiki**: 105 Chinese-language playbooks for solopreneurs and indie hackers in cross-border e-commerce and SaaS/subscriptions, updated daily. Most entries turn a fresh platform policy change (Amazon, TikTok Shop, Shopify, eBay, Stripe, Lemon Squeezy, App Store, Google Play, Walmart, Etsy, Google Merchant Center, USPS, UPS, FedEx, DHL Express) into a sellable "readiness audit" service: who is affected, why now, how one person can start in two weeks, how to charge, and the pitfalls, with links to official sources. Start with the [evergreen picks](#常青精选新手从这里开始) or the [deadline table](#临期窗口). ⭐ Star to follow along.
 
 ## 参与贡献
 

@@ -108,3 +108,4 @@
 | TikTok Shop 新加坡站平台佣金调整利润体检（2026-12-28 起全部类目调整 × 交易手续费维持 3.27% × 按三级类目与 BXP 重算） | SaaS | 运营 | | [s95-tiktok-shop-singapore-commission-readiness](entries/s95-tiktok-shop-singapore-commission-readiness.md) |
 | Amazon 日本站 2027 费用调整利润体检（01-15 FBA 配送费下调 × 02-01 低库存费免除 12 个月 × 04-01 销售佣金上调与 181 天库龄仓储） | SaaS | 运营 | | [s96-amazon-jp-2027-fee-readiness](entries/s96-amazon-jp-2027-fee-readiness.md) |
 | 英国 DMCC 消费者订阅新规就绪体检（2027-01-01 起新签合同适用 × 结账直显关键信息 × 续费提醒与 14 天续费冷静期 × 在线便捷退订） | SaaS | 皆可 | | [s97-uk-dmcc-subscription-rules-readiness](entries/s97-uk-dmcc-subscription-rules-readiness.md) |
+| 美国加州与科罗拉多州 SaaS 销售税就绪体检（2027-01-01 起两州同步开征 × 加州应急条例 12-10 获批 × 按月续费不豁免 × 科州仅签字谈判协议可免） | SaaS | 皆可 | | [s98-us-ca-co-saas-sales-tax-readiness](entries/s98-us-ca-co-saas-sales-tax-readiness.md) |
